@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/banner.svg" alt="Pulse, a wearable haptic metronome" width="100%">
+
 </p>
 
 <p align="center">
